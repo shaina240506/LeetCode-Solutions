@@ -30,6 +30,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
@@ -46,6 +47,7 @@
 | [0012-integer-to-roman](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0507-perfect-number) |
