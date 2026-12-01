@@ -59,6 +59,7 @@
 | [0013-roman-to-integer](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
