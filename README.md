@@ -27,6 +27,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
@@ -78,6 +79,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
