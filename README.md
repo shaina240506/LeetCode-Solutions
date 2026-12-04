@@ -25,6 +25,7 @@
 | [0608-tree-node](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0608-tree-node) |
 | [0619-biggest-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0620-not-boring-movies) |
+| [0626-exchange-seats](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0626-exchange-seats) |
 | [0627-swap-sex-of-employees](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
