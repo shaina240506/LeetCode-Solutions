@@ -33,6 +33,7 @@
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1148-article-views-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 ## Array
 |  |
