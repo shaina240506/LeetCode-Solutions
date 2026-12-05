@@ -42,6 +42,7 @@
 | [1633-percentage-of-users-attended-a-contest](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1661-average-time-of-process-per-machine](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1667-fix-names-in-a-table) |
+| [1683-invalid-tweets](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 ## Array
 |  |
