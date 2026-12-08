@@ -55,6 +55,7 @@
 | [1978-employees-whose-manager-left-the-company](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/shaina240506/LeetCode-Solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3220-odd-and-even-transactions](https://github.com/shaina240506/LeetCode-Solutions/tree/master/3220-odd-and-even-transactions) |
+| [3436-find-valid-emails](https://github.com/shaina240506/LeetCode-Solutions/tree/master/3436-find-valid-emails) |
 | [3465-find-products-with-valid-serial-numbers](https://github.com/shaina240506/LeetCode-Solutions/tree/master/3465-find-products-with-valid-serial-numbers) |
 ## Array
 |  |
