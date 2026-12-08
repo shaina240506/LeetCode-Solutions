@@ -52,6 +52,7 @@
 | [1795-rearrange-products-table](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1795-rearrange-products-table) |
 | [1873-calculate-special-bonus](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1873-calculate-special-bonus) |
 | [1890-the-latest-login-in-2020](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1890-the-latest-login-in-2020) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Array
 |  |
 | ------- |
