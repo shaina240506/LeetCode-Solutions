@@ -32,6 +32,7 @@
 | [1084-sales-analysis-iii](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1084-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1148-article-views-i) |
+| [1164-product-price-at-a-given-date](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1164-product-price-at-a-given-date) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1407-top-travellers) |
