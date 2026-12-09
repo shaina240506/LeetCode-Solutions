@@ -38,6 +38,7 @@
 | [1211-queries-quality-and-percentage](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1280-students-and-examinations](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1341-movie-rating](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1407-top-travellers) |
 | [1484-group-sold-products-by-the-date](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
