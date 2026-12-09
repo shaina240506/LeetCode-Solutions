@@ -40,6 +40,7 @@
 | [1327-list-the-products-ordered-in-a-period](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1341-movie-rating](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1341-movie-rating) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1393-capital-gainloss](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1407-top-travellers) |
 | [1484-group-sold-products-by-the-date](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
 | [1527-patients-with-a-condition](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1527-patients-with-a-condition) |
