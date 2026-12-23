@@ -81,6 +81,7 @@
 | [0053-maximum-subarray](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
@@ -138,6 +139,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0367-valid-perfect-square](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
@@ -230,4 +232,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
