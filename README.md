@@ -87,6 +87,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
@@ -234,6 +235,7 @@
 | [0070-climbing-stairs](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0120-triangle) |
 ## Manacher
 |  |
 | ------- |
