@@ -79,6 +79,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [1903-largest-odd-number-in-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
@@ -213,6 +215,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0055-jump-game) |
 ## Manacher
 |  |
 | ------- |
