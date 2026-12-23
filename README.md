@@ -91,6 +91,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0611-valid-triangle-number](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
 |  |
@@ -99,6 +100,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 ## Math
 |  |
 | ------- |
@@ -129,12 +131,14 @@
 | [0038-count-and-say](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/shaina240506/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 ## Recursion
 |  |
 | ------- |
@@ -241,6 +245,7 @@
 | [0120-triangle](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 ## Manacher
 |  |
 | ------- |
@@ -254,6 +259,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 ## Matrix
 |  |
 | ------- |
@@ -310,4 +316,8 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/shaina240506/LeetCode-Solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
